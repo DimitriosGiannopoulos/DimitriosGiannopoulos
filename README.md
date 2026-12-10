@@ -1,52 +1,61 @@
-<!--
-  DYNAMIC BANNER – replace with your own if desired
--->
 <p align="center">
   <img src="https://raw.githubusercontent.com/DimitriosGiannopoulos/DimitriosGiannopoulos/main/matrix-profile.svg" width="100%" alt="Matrix Banner" />
 </p>
 
 ---
 
-<h1 align="center">👋 Hi, I'm Dimitris Giannopoulos</h1>
+<h1 align="center">Dimitris Giannopoulos</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=IT+Systems+Architect;Deep+Tech+%26+RF+Design+Specialist;5G%2F6G+%26+NTN+Researcher;Generative+AI+%26+Cybersecurity+Expert" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=IT+Systems+Architect+%26+Deep+Tech+Specialist;5G%2F6G+Non-Terrestrial+Networks+%26+Orbital+Comms;Official+World+Record+Holder+(Credly);Generative+AI%2C+Neuromorphic+%26+Zero-Trust" alt="Animated Typing Header" />
+</p>
+
+<p align="center">
+  <a href="https://dimitriosgiannopoulos.github.io/"><strong>GitHub Pages Site</strong></a> ·
+  <a href="https://www.dimitrisgiannopoulos.gr"><strong>dimitrisgiannopoulos.gr</strong></a> ·
+  <a href="https://www.linkedin.com/in/giannopoulosdimitris"><strong>LinkedIn</strong></a> ·
+  <a href="https://orcid.org/0009-0005-6380-3163"><strong>ORCID</strong></a>
 </p>
 
 ---
 
-### 🧠 About Me
+### About
 
-I'm a **IT Systems Architect** and **Deep Tech Specialist** with **800+ certified credentials**.  
-My work sits at the intersection of the **Physical Layer** (RF Design, 5G/6G, Non‑Terrestrial Networks) and the **Cognitive Layer** (Generative AI, Neuromorphic Computing).  
-I design secure, resilient architectures by integrating advanced cybersecurity frameworks with cloud‑native orchestration.
+**IT Systems Architect** and **Deep Tech Specialist** engineering high-assurance infrastructures across **5G/6G Non-Terrestrial Networks (NTN)**, RF & satellite-terrestrial links, cloud-native systems, Generative AI, neuromorphic computing, and Zero-Trust cybersecurity.
 
-- 🔭 Currently exploring **Neuromorphic SNNs** and **Quantum‑AI** acceleration.  
-- 🌱 Always learning: CUDA, Qiskit, and next‑gen wireless protocols.  
-- 👯 Open to collaborate on **AI‑driven security** and **high‑performance computing** projects.  
-- 💬 Ask me about **5G/6G PHY**, **LLM security**, or **MLOps**.  
+- **1,000+** exam-validated certifications and **1,414** verified skills, including the official world record for the most verified IT and technology digital badges earned by an individual on Credly.
+- Bridging **orbital & wireless physical-layer engineering** with **autonomous intelligence and security**.
 
 ---
 
-### 🛠️ Tech Stack
+### Space, NTN & Orbital Systems
 
-| Category | Technologies |
-|----------|--------------|
-| **AI / ML** | Python, PyTorch, TensorFlow, CUDA, Qiskit, Scikit‑learn |
-| **Security** | Penetration Testing, Threat Intelligence, Zero‑Trust Architecture |
-| **Infrastructure** | Docker, Kubernetes, Linux, Bash, Git, GitHub Actions |
-| **Wireless / RF** | 5G/6G NR, NTN, SDR, MATLAB, HFSS |
-| **Certifications** | IBM Certified Professional, Microsoft Certified Professional, Google Certified Professional, ACM Member (#8795535) |
+- **5G/6G & Non-Terrestrial Networks (NTN):** Satellite-terrestrial architectures, RF design, spectrum analysis, and link/signal validation.
+- **ESA / NASA Citizen Science (Zooniverse):** Active data analyst contributor on space & astronomical observation datasets.
+- **Distributed Scientific Computing:** Science United (UC Berkeley / NSF — ID: `129771`) & Einstein@Home (ID: `1066985`).
+- **Space Heritage & Archival:** Arch Mission Foundation supporter & **Zenodo (CERN)** archived records (`23886876` · `23886875` · `23887024`).
 
 ---
 
-### 📄 Research & Publications
+### Core Stack & Focus Areas
 
-- **ORCID**: [0009‑0005‑6380‑3163]  
-- **Web of Science**: [QTS‑7063‑2026]  
-- **EURAXESS**: Research Network Member  
+| Domain | Technologies & Focus |
+|--------|----------------------|
+| **Space, RF & NTN** | 5G/6G NR, Non-Terrestrial Networks (NTN), Satellite-Terrestrial Links, RF Design, Spectrum Analysis |
+| **AI & Deep Tech** | Python, PyTorch, TensorFlow, CUDA, Qiskit, Neuromorphic & Spiking Networks, Data Science |
+| **Cybersecurity** | Zero-Trust Architecture, Micro-Segmentation, Threat Modeling, Governance & Compliance |
+| **Cloud & Infra** | Multi-Cloud (Azure, GCP, IBM Cloud), Docker, Kubernetes, CI/CD, Linux |
+| **Credentials & Societies** | Columbia University, Univ. of Cincinnati, IBM, Google, Microsoft, AWS, Cisco, Fortinet · IEEE, ACM, IETF, AAAS, EURAXESS |
 
-#### 📝 Featured Medium Article
+---
+
+### Research & Writing
+
+- **ORCID:** `0009-0005-6380-3163`
+- **Web of Science ResearcherID:** `QTS-7063-2026`
+- **EURAXESS:** European Research Network Member
+
+#### Featured Essay on Medium
 <a href="https://medium.com/@dgiannopoulos_32736/the-paradox-of-personal-ai-f3cdf5951c74">
   <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*vynryEDAcwB-eFEShayDcg.jpeg" width="400" alt="The Paradox of Personal AI" />
   <br />
@@ -55,55 +64,44 @@ I design secure, resilient architectures by integrating advanced cybersecurity f
 
 ---
 
-
-
-### 🐍 Contribution Snake
+### Animated Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DimitriosGiannopoulos/DimitriosGiannopoulos/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
+  <img src="https://raw.githubusercontent.com/DimitriosGiannopoulos/DimitriosGiannopoulos/output/github-contribution-grid-snake.svg" alt="Animated Contribution Snake" />
 </p>
 
 ---
 
-### 🌐 Connect With Me
+### Profiles & Identifiers
 
-[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/dimitrisgiannopoulos)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giannopoulosdimitrios)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giannopoulosdimitris)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DimitriosGiannopoulos)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-6380-3163)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@dgiannopoulos_32736)
-[![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/dimitriosgiannopoulos)
-[![Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/dimitrisyanno)
+[![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@dimitrisigiannopoulos)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/dgiannopoulos)
-[![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://hashnode.com/@dimitrisgiannopoulos)
-[![Product Hunt](https://img.shields.io/badge/Product_Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/@dimitris_giannopoulos)
+[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/dimitrisgiannopoulos)
+[![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/dimitriosgiannopoulos)
 
 <details>
-<summary><b>📌 More Profiles</b></summary>
+<summary><b>More Profiles</b></summary>
 
-- [About.me](https://about.me/dimitriosgiannopoulos)  
-- [Academia.edu](https://independent.academia.edu/DimitrisGiannopoulos11)  
-- [Indie Hackers](https://www.indiehackers.com/dgiannopoulos)  
-- [Hackernoon](https://hackernoon.com/u/dimitrisgiannopoulos)  
-- [Behance](https://www.behance.net/dimitrigiannop3)  
-- [Crunchbase](https://crunchbase.com/person/dimitris-giannopoulos-b0f1)  
-- [Linktr.ee](https://linktr.ee/dgiannopoulos)  
-- [Gravatar](https://gravatar.com/giannopoulosdimitris)  
-- [Peerlist](https://peerlist.io/dgiannopoulos)  
-- [Notion](https://dimitrisgiannopoulos.notion.site/Dimitrios-Giannopoulos-3ad7b92d7e60801da447c140ce66608e)  
-- [Carrd](https://dimitriosgiannopoulos.carrd.co/)  
+- [Academia.edu](https://independent.academia.edu/DimitrisGiannopoulos11)
+- [Web of Science](https://www.webofscience.com/wos/author/record/QTS-7063-2026)
+- [Peerlist](https://peerlist.io/dgiannopoulos)
+- [Crunchbase](https://www.crunchbase.com/person/dimitris-giannopoulos-b0f1)
+- [Behance](https://www.behance.net/dimitrisgiannop3)
+- [X](https://x.com/dimitrisyanno)
+- [Gravatar](https://gravatar.com/giannopoulosdimitris)
+- [Linktree](https://linktr.ee/dgiannopoulos)
+- [Taplink](https://dimitrisgiannopoulos.taplink.bio)
+- [Notion](https://dimitriosgiannopoulos.notion.site/Dimitrios-Giannopoulos-3ad7b9d7e60801da447c140ce66608e)
+- [Website](https://www.dimitrisgiannopoulos.gr)
 
 </details>
 
 ---
 
-### 🧾 Visitor Counter
-
 <p align="center">
-  <img src="https://img.shields.io/badge/VISITORS-24,982,092-ff0055?style=for-the-badge&logo=awesomewm&logoColor=00ffff&labelColor=1a1a1a" alt="Visitor Counter" />
-</p>
-
----
-
-<p align="center">
-  <i>“Building the bridge between bits and waves.”</i>
+  <i>Engineering across orbital links, intelligent systems, and high-assurance architectures.</i>
 </p>
