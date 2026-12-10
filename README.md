@@ -1,80 +1,107 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dimitris Giannopoulos — IT Systems Architect &amp; Deep Tech Specialist</title>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DimitriosGiannopoulos/DimitriosGiannopoulos/main/matrix-profile.svg" width="100%" alt="Matrix Banner" />
+</p>
 
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PD2J2RZL"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-</script>
+---
 
-<script type="application/ld+json">
-{
-"@context": "https://schema.org",
-"@type": "Person",
-"name": "Dimitris Giannopoulos",
-"alternateName": "Δημήτρης Γιαννόπουλος",
-"url": "https://www.dimitrisgiannopoulos.gr",
-"jobTitle": "IT Systems Architect & Deep Tech Specialist",
-"sameAs": [
-"https://www.linkedin.com/in/giannopoulosdimitris",
-"https://github.com/DimitriosGiannopoulos",
-"https://dev.to/dimitrisgiannopoulos",
-"https://hackerone.com/dimitriosgiannopoulos",
-"https://peerlist.io/dgiannopoulos",
-"https://gravatar.com/giannopoulosdimitris",
-"https://medium.com/@dgiannopoulos_32736",
-"https://substack.com/@dimitrisigiannopoulos",
-"https://dimitriosgiannopoulos.blogspot.com/",
-"https://dimitriosgiannopoulos.notion.site/Dimitrios-Giannopoulos-3ad7b9d7e60801da447c140ce66608e",
-"https://x.com/dimitrisyanno",
-"https://linktr.ee/dgiannopoulos",
-"https://dimitrisgiannopoulos.taplink.bio",
-"https://www.crunchbase.com/person/dimitris-giannopoulos-b0f1",
-"https://www.behance.net/dimitrisgiannop3",
-"https://www.facebook.com/dimitris.giannopoulos.925",
-"https://www.kaggle.com/dgiannopoulos",
-"https://www.webofscience.com/wos/author/record/QTS-7063-2026",
-"https://orcid.org/0009-0005-6380-3163",
-"https://independent.academia.edu/DimitrisGiannopoulos11"
-]
-}
-</script>
+<h1 align="center">Dimitris Giannopoulos</h1>
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=IT+Systems+Architect+%26+Deep+Tech+Specialist;5G%2F6G+Non-Terrestrial+Networks+%26+Orbital+Comms;Official+World+Record+Holder+(Credly);Generative+AI%2C+Neuromorphic+%26+Zero-Trust" alt="Animated Typing Header" />
+</p>
 
-html, body {
-  margin: 0;
-  padding: 0;
-  background: #05060b;
-  color: #f8fafc;
-  overflow-x: clip;
-}
+<p align="center">
+  <a href="https://www.dimitrisgiannopoulos.gr"><strong>dimitrisgiannopoulos.gr</strong></a> ·
+  <a href="https://www.linkedin.com/in/giannopoulosdimitris"><strong>LinkedIn</strong></a> ·
+  <a href="https://orcid.org/0009-0005-6380-3163"><strong>ORCID</strong></a> ·
+  <a href="https://medium.com/@dgiannopoulos_32736"><strong>Medium</strong></a>
+</p>
 
-#dg{max-width:100vw;min-width:0;width:100%;float:none;--bg:#05060b;--t:#f8fafc;--m:#94a3b8;--a:#38bdf8;--b:#f59e0b;--c:#a3e635;--card:rgba(9,12,22,0.82);--line:rgba(255,255,255,0.08);position:relative;min-height:100vh;z-index:2;overflow-x:clip;background:var(--bg);color:var(--t);font:400 16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,sans-serif;letter-spacing:-0.01em;text-transform:none;text-align:left;scroll-behavior:smooth}
-#dg *{box-sizing:border-box;margin:0;padding:0;max-width:none;min-width:0;float:none;font-family:inherit;letter-spacing:inherit;text-transform:none;text-indent:0}
-#dg a{color:inherit;text-decoration:none}
-#dg #dgfx{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;display:block}
-#dg .prog{position:fixed;top:0;left:0;height:2.5px;width:0;z-index:50;background:linear-gradient(90deg,var(--a),var(--b));will-change:width}
+---
 
-#dg .nav-bar{display:flex;justify-content:space-between;align-items:center;padding:24px 0 16px;border-bottom:1px solid rgba(255,255,255,0.05);margin-bottom:32px}
-#dg .brand{font-size:15px;font-weight:800;letter-spacing:0.08em;color:#fff;text-transform:uppercase}
-#dg .nav-links{display:flex;flex-wrap:wrap;gap:24px;font-size:13px;font-weight:500;color:var(--m)}
-#dg .nav-links a{white-space:nowrap;transition:color 0.15s ease}
-#dg .nav-links a:hover{color:#fff}
+### About
 
-#dg .wrap{position:relative;z-index:2;max-width:1120px;width:100%;margin:0 auto;padding:10px 24px 30px}
-#dg .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
-#dg .tile{position:relative;padding:34px;border-radius:24px;border:1px solid var(--line);background:var(--card);overflow:hidden;transition:border-color 0.2s ease,transform 0.2s ease}
-#dg .tile:hover{border-color:rgba(245,158,11,0.35)}
+**IT Systems Architect** and **Deep Tech Specialist** engineering high-assurance infrastructures across **5G/6G Non-Terrestrial Networks (NTN)**, RF & satellite-terrestrial links, cloud-native systems, Generative AI, neuromorphic computing, and Zero-Trust cybersecurity.
 
-#dg .main{grid-column:span 4;padding:48px 44px}
-#dg .tag{display:inline-flex;align-items:center;padding:5px 13px;border-radius:99px;border:1px solid rgba(245,158,11,0.25);background:rgba(245,158,11,0.06);font-size:11px;font-weight:700;letter-spacing:0.08em;color:var(--b);text-transform:uppercase;margin-bottom:24px}
-#dg .tag b{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--b);margin-right:7px;animation:pulseDot 2s ease-in-out infinite}
-@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.45);opacity:0.55}}
-#dg .nm{font-size:16px;font-weight:600;letter-
+- **1,000+** exam-validated certifications and **1,414** verified skills, including the official world record for the most verified IT and technology digital badges earned by an individual on Credly.
+- Bridging **orbital & wireless physical-layer engineering** with **autonomous intelligence and security**.
+
+---
+
+### Space, NTN & Orbital Systems
+
+- **5G/6G & Non-Terrestrial Networks (NTN):** Satellite-terrestrial architectures, RF design, spectrum analysis, and link/signal validation.
+- **ESA / NASA Citizen Science (Zooniverse):** Active data analyst contributor on space & astronomical observation datasets.
+- **Distributed Scientific Computing:** Science United (UC Berkeley / NSF — ID: `129771`) & Einstein@Home (ID: `1066985`).
+- **Space Heritage & Archival:** Arch Mission Foundation supporter & **Zenodo (CERN)** archived records (`23886876` · `23886875` · `23887024`).
+
+---
+
+### Core Stack & Focus Areas
+
+| Domain | Technologies & Focus |
+|--------|----------------------|
+| **Space, RF & NTN** | 5G/6G NR, Non-Terrestrial Networks (NTN), Satellite-Terrestrial Links, RF Design, Spectrum Analysis |
+| **AI & Deep Tech** | Python, PyTorch, TensorFlow, CUDA, Qiskit, Neuromorphic & Spiking Networks, Data Science |
+| **Cybersecurity** | Zero-Trust Architecture, Micro-Segmentation, Threat Modeling, Governance & Compliance |
+| **Cloud & Infra** | Multi-Cloud (Azure, GCP, IBM Cloud), Docker, Kubernetes, CI/CD, Linux |
+| **Credentials & Societies** | Columbia University, Univ. of Cincinnati, IBM, Google, Microsoft, AWS, Cisco, Fortinet · IEEE, ACM, IETF, AAAS, EURAXESS |
+
+---
+
+### Research & Writing
+
+- **ORCID:** `0009-0005-6380-3163`
+- **Web of Science ResearcherID:** `QTS-7063-2026`
+- **EURAXESS:** European Research Network Member
+
+#### Featured Essay on Medium
+<a href="https://medium.com/@dgiannopoulos_32736/the-paradox-of-personal-ai-f3cdf5951c74">
+  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*vynryEDAcwB-eFEShayDcg.jpeg" width="400" alt="The Paradox of Personal AI" />
+  <br />
+  <strong>The Paradox of Personal AI</strong>
+</a>
+
+---
+
+### Animated Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DimitriosGiannopoulos/DimitriosGiannopoulos/output/github-contribution-grid-snake.svg" alt="Animated Contribution Snake" />
+</p>
+
+---
+
+### Profiles & Identifiers
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giannopoulosdimitris)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DimitriosGiannopoulos)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-6380-3163)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@dgiannopoulos_32736)
+[![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@dimitrisigiannopoulos)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/dgiannopoulos)
+[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/dimitrisgiannopoulos)
+[![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/dimitriosgiannopoulos)
+
+<details>
+<summary><b>More Profiles</b></summary>
+
+- [Academia.edu](https://independent.academia.edu/DimitrisGiannopoulos11)
+- [Web of Science](https://www.webofscience.com/wos/author/record/QTS-7063-2026)
+- [Peerlist](https://peerlist.io/dgiannopoulos)
+- [Crunchbase](https://www.crunchbase.com/person/dimitris-giannopoulos-b0f1)
+- [Behance](https://www.behance.net/dimitrisgiannop3)
+- [X](https://x.com/dimitrisyanno)
+- [Gravatar](https://gravatar.com/giannopoulosdimitris)
+- [Linktree](https://linktr.ee/dgiannopoulos)
+- [Taplink](https://dimitrisgiannopoulos.taplink.bio)
+- [Notion](https://dimitriosgiannopoulos.notion.site/Dimitrios-Giannopoulos-3ad7b9d7e60801da447c140ce66608e)
+- [Website](https://www.dimitrisgiannopoulos.gr)
+
+</details>
+
+---
+
+<p align="center">
+  <i>Engineering across orbital links, intelligent systems, and high-assurance architectures.</i>
+</p>
