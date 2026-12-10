@@ -11,45 +11,45 @@
 </p>
 
 <p align="center">
+  <a href="https://dimitriosgiannopoulos.github.io/"><strong>Interactive Space &amp; Deep Tech Site</strong></a> ·
   <a href="https://www.dimitrisgiannopoulos.gr"><strong>dimitrisgiannopoulos.gr</strong></a> ·
   <a href="https://www.linkedin.com/in/giannopoulosdimitris"><strong>LinkedIn</strong></a> ·
-  <a href="https://orcid.org/0009-0005-6380-3163"><strong>ORCID</strong></a> ·
-  <a href="https://medium.com/@dgiannopoulos_32736"><strong>Medium</strong></a>
+  <a href="https://orcid.org/0009-0005-6380-3163"><strong>ORCID</strong></a>
 </p>
 
 ---
 
 ### About
 
-**IT Systems Architect** and **Deep Tech Specialist** engineering high-assurance infrastructures across **5G/6G Non-Terrestrial Networks (NTN)**, RF & satellite-terrestrial links, cloud-native systems, Generative AI, neuromorphic computing, and Zero-Trust cybersecurity.
+**IT Systems Architect** and **Deep Tech Specialist** engineering high-assurance infrastructures across **5G/6G Non-Terrestrial Networks (NTN)**, RF &amp; satellite-terrestrial links, cloud-native systems, Generative AI, neuromorphic computing, and Zero-Trust cybersecurity.
 
 - **1,000+** exam-validated certifications and **1,414** verified skills, including the official world record for the most verified IT and technology digital badges earned by an individual on Credly.
-- Bridging **orbital & wireless physical-layer engineering** with **autonomous intelligence and security**.
+- Full interactive portfolio with animated space &amp; orbital visuals: **[dimitriosgiannopoulos.github.io](https://dimitriosgiannopoulos.github.io/)**.
 
 ---
 
-### Space, NTN & Orbital Systems
+### Space, NTN &amp; Orbital Systems
 
-- **5G/6G & Non-Terrestrial Networks (NTN):** Satellite-terrestrial architectures, RF design, spectrum analysis, and link/signal validation.
-- **ESA / NASA Citizen Science (Zooniverse):** Active data analyst contributor on space & astronomical observation datasets.
-- **Distributed Scientific Computing:** Science United (UC Berkeley / NSF — ID: `129771`) & Einstein@Home (ID: `1066985`).
-- **Space Heritage & Archival:** Arch Mission Foundation supporter & **Zenodo (CERN)** archived records (`23886876` · `23886875` · `23887024`).
+- **5G/6G &amp; Non-Terrestrial Networks (NTN):** Satellite-terrestrial architectures, RF design, spectrum analysis, and link/signal validation.
+- **ESA / NASA Citizen Science (Zooniverse):** Active data analyst contributor on space &amp; astronomical observation datasets.
+- **Distributed Scientific Computing:** Science United (UC Berkeley / NSF — ID: `129771`) &amp; Einstein@Home (ID: `1066985`).
+- **Space Heritage &amp; Archival:** Arch Mission Foundation supporter &amp; **Zenodo (CERN)** archived records (`23886876` · `23886875` · `23887024`).
 
 ---
 
-### Core Stack & Focus Areas
+### Core Stack &amp; Focus Areas
 
-| Domain | Technologies & Focus |
+| Domain | Technologies &amp; Focus |
 |--------|----------------------|
-| **Space, RF & NTN** | 5G/6G NR, Non-Terrestrial Networks (NTN), Satellite-Terrestrial Links, RF Design, Spectrum Analysis |
-| **AI & Deep Tech** | Python, PyTorch, TensorFlow, CUDA, Qiskit, Neuromorphic & Spiking Networks, Data Science |
-| **Cybersecurity** | Zero-Trust Architecture, Micro-Segmentation, Threat Modeling, Governance & Compliance |
-| **Cloud & Infra** | Multi-Cloud (Azure, GCP, IBM Cloud), Docker, Kubernetes, CI/CD, Linux |
-| **Credentials & Societies** | Columbia University, Univ. of Cincinnati, IBM, Google, Microsoft, AWS, Cisco, Fortinet · IEEE, ACM, IETF, AAAS, EURAXESS |
+| **Space, RF &amp; NTN** | 5G/6G NR, Non-Terrestrial Networks (NTN), Satellite-Terrestrial Links, RF Design, Spectrum Analysis |
+| **AI &amp; Deep Tech** | Python, PyTorch, TensorFlow, CUDA, Qiskit, Neuromorphic &amp; Spiking Networks, Data Science |
+| **Cybersecurity** | Zero-Trust Architecture, Micro-Segmentation, Threat Modeling, Governance &amp; Compliance |
+| **Cloud &amp; Infra** | Multi-Cloud (Azure, GCP, IBM Cloud), Docker, Kubernetes, CI/CD, Linux |
+| **Credentials &amp; Societies** | Columbia University, Univ. of Cincinnati, IBM, Google, Microsoft, AWS, Cisco, Fortinet · IEEE, ACM, IETF, AAAS, EURAXESS |
 
 ---
 
-### Research & Writing
+### Research &amp; Writing
 
 - **ORCID:** `0009-0005-6380-3163`
 - **Web of Science ResearcherID:** `QTS-7063-2026`
@@ -72,8 +72,9 @@
 
 ---
 
-### Profiles & Identifiers
+### Profiles &amp; Identifiers
 
+[![Site](https://img.shields.io/badge/GitHub%20Pages-38BDF8?style=for-the-badge&logo=githubpages&logoColor=05060b)](https://dimitriosgiannopoulos.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giannopoulosdimitris)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DimitriosGiannopoulos)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-6380-3163)
@@ -86,6 +87,7 @@
 <details>
 <summary><b>More Profiles</b></summary>
 
+- [GitHub Pages Site](https://dimitriosgiannopoulos.github.io/)
 - [Academia.edu](https://independent.academia.edu/DimitrisGiannopoulos11)
 - [Web of Science](https://www.webofscience.com/wos/author/record/QTS-7063-2026)
 - [Peerlist](https://peerlist.io/dgiannopoulos)
